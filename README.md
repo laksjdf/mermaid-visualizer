@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Mermaid Visualizer
 
 [简体中文说明](README.zh-CN.md)
@@ -144,3 +145,7 @@ mermaid-visualizer/
 ```
 
 `agents/openai.yaml` is optional UI metadata for runtimes that support it. The core behavior is described in `SKILL.md`; detailed reusable diagram patterns are in `references/visual-patterns.md`.
+=======
+# mermaid-visualizer
+Mermaid Visualizer 是一个平台无关的 skill，用于把任务、需求、Bug 分析、实现计划、业务流程、事故复盘、架构说明、数据模型和优先级排序问题转换成合适的 Mermaid 图。  它的重点不是“总是画流程图”，而是根据场景选择更合适的图：交互用时序图，状态用状态图，计划用甘特图，数据关系用 ER 图，优先级用象限图。
+>>>>>>> bfeb8bd062406f0f26c7f87a670afb8b94e47262
