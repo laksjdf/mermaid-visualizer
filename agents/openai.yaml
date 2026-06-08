@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mermaid Visualizer"
+  short_description: "Choose the right Mermaid diagram for complex analysis."
+  default_prompt: "Use $mermaid-visualizer to turn this task, requirement, or bug analysis into the most suitable Mermaid diagram."
